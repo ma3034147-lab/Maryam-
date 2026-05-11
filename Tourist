@@ -1,0 +1,35 @@
+void monitorTouristFlow(int touristCount, int zoneID) {
+    string status;
+if (touristCount < 50) {
+        status = "Normal Flow";
+} else if (touristCount >= 50 && touristCount <= 100) {
+        status = "Moderate Crowd";
+    } else 
+{
+        status = "High Congestion - Take Action!";
+    }
+cout << "Current Status: " << status << endl;
+
+switch (zoneID) {
+        case 1:
+            cout << "Location: Heritage Village. Action: Alert staff at Gate A." << endl;
+            break;
+        case 2:
+            cout << "Location: National Museum. Action: Open extra ticket counters." << endl;
+            break;
+        default:
+            cout << "Location: General Area. Action: Continue standard monitoring." << endl;
+            break;
+    }
+}
+
+int main() {
+    int tourists, zone;
+    cout << "Enter number of tourists: ";
+    cin >> tourists;
+    cout << "Enter Zone ID (1 or 2): ";
+    cin >> zone;
+
+    monitorTouristFlow(tourists, zone);
+    return 0;
+}
