@@ -15,7 +15,7 @@ switch (zoneID) {
             cout << "Location: Heritage Village. Action: Alert staff at Gate A." << endl;
             break;
         case 2:
-            cout << "Location: National Museum. Action: Open extra ticket counters." << endl;
+            cout << "Location: National Museum. Action: Open extra ticket counters and information desk." << endl;
             break;
         default:
             cout << "Location: General Area. Action: Continue standard monitoring." << endl;
