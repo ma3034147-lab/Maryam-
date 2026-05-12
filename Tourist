@@ -1,6 +1,6 @@
 void monitorTouristFlow(int touristCount, int zoneID) {
     string status;
-if (touristCount < 50) {
+if (touristCount < 40) {
         status = "Normal Flow";
 } else if (touristCount >= 50 && touristCount <= 100) {
         status = "Moderate Crowd";
